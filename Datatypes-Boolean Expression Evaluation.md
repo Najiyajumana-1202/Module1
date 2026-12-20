@@ -33,15 +33,8 @@ print("c:", c)
 print("d:", d)
 ```
 ## Output
-```
-a is False
+<img width="1192" height="437" alt="image" src="https://github.com/user-attachments/assets/46dc7ec1-3ad7-4b2c-ad4e-087678fde990" />
 
-b is True
-
-c: 2
-
-d: 9
-```
 ## Result
 Thus, the Python program to evaluate boolean expressions was executed successfully, and the output was verified
 
