@@ -14,10 +14,9 @@ men_stepped_on_the_moon = input("Enter a value: ")
 print(men_stepped_on_the_moon)
 ```
 ## Output
-```
-Enter a value: 12
-12
-```
+<img width="1202" height="67" alt="image" src="https://github.com/user-attachments/assets/14d15049-5e8d-4a76-900c-e8e65f4dc9a4" />
+<img width="1207" height="67" alt="image" src="https://github.com/user-attachments/assets/9acf2a21-0fb9-4df7-8b88-994651563be4" />
+
 ## Result
 The Python program to read a string input from the user, store it in the variable men_stepped_on_the_moon, and display its value was successfully executed, and the output was verified.
 
